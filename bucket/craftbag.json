@@ -1,12 +1,12 @@
 {
-    "version": "0.10.0",
+    "version": "0.10.1",
     "description": "Discover and load Agent Skills for CLI and MCP hosts",
     "homepage": "https://github.com/craftbag/craftbag",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/craftbag/craftbag/releases/download/v0.10.0/craftbag-x86_64-pc-windows-msvc.zip",
-            "hash": "84734443ab2dff3f0c8771081d6502d42de1911de475b2a26063d52dab95fbd6"
+            "url": "https://github.com/craftbag/craftbag/releases/download/v0.10.1/craftbag-x86_64-pc-windows-msvc.zip",
+            "hash": "0283ca95cb5a7484af97d969022e60387bd5fbec1789969b9a094d57c80bb75f"
         }
     },
     "bin": [
